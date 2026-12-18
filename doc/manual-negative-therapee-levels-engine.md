@@ -6,10 +6,11 @@ Negative Therapee Levels Engine V0.20 es una edición de RawTherapee 5.13 para r
 
 - [Positivar un negativo](#positivar-un-negativo)
 - [Ajustar el positivo](#ajustar-el-positivo)
-- [Revelar y retocar](#revelar-y-retocar)
-- [Comparar y gestionar versiones](#comparar-y-gestionar-versiones)
-- [Capturar con Hotfolder](#capturar-con-hotfolder)
-- [Exportar JPG y usar la cola](#exportar-jpg-y-usar-la-cola)
+- [Mejoras generales de RawTherapee](#mejoras-generales-de-rawtherapee)
+  - [Revelar y retocar](#revelar-y-retocar)
+  - [Comparar y gestionar versiones](#comparar-y-gestionar-versiones)
+  - [Capturar con Hotfolder](#capturar-con-hotfolder)
+  - [Exportar JPG y usar la cola](#exportar-jpg-y-usar-la-cola)
 - [Rendimiento, compatibilidad y pruebas](#rendimiento-compatibilidad-y-pruebas)
 
 ## Positivar un negativo
@@ -59,67 +60,83 @@ Detalles del proceso y alcance de la simulación. [Corrección del positivo](raw
 
 | Herramienta | Uso |
 | --- | --- |
-| **Tono de copia** | Mueve el punto a la derecha para aumentar el contraste y hacia arriba para aumentar el brillo. **Saturación** tiene su propio deslizador. La varita sólo recalcula Brillo del positivo, en color o B/N. Los tres valores son los de **Exposición**, así que puedes alternar entre el gráfico y los deslizadores. |
+| **Tono de copia** | Mueve el punto a la derecha para aumentar el contraste y hacia arriba para aumentar el brillo. **Saturación** tiene su propio deslizador. Los controles manuales sirven también para fotografías normales y comparten los valores de **Exposición**. La varita recalcula Brillo para negativos ya invertidos en color o B/N. |
 | **Color de copia** | Elige **Negros**, **Medios** o **Blancos** y mueve el punto hacia amarillo (arriba a la izquierda), verde (arriba a la derecha), magenta (abajo a la izquierda) o azul (abajo a la derecha). Edita los niveles RGB del grupo elegido. La varita calcula el **Balance RGB automático** y selecciona **Medios**. |
 
 En ambos gráficos, **Mayús** fija un eje durante el arrastre. Las flechas permiten ajustar por pasos. Doble clic o **Inicio** restablece el ajuste. En Tono se recuperan brillo y contraste neutros. En Color se recuperan los últimos valores de Auto para negros y blancos cuando existen, o se neutraliza el balance en medios. Color de copia está disponible con inversión en color.
 
 [Tono de copia](print-tone.md), [Color de copia](print-color.md)
 
-## Revelar y retocar
+## Mejoras generales de RawTherapee
 
-### Curvas y color
+Este capítulo reúne las mejoras de esta edición que puedes usar al revelar RAW de cámara con tus perfiles habituales. Puedes retocar la foto, comparar el resultado con una referencia neutra, guardar varias versiones y exportar desde el editor o por lotes. [Versión base de RawTherapee 5.13](https://github.com/RawTherapee/RawTherapee/releases/tag/5.13)
 
-- **Curvas de puntos.** Disponible en **Positivado** y **Exposición**, tanto para positivos como para RAW normales. Selecciona la curva general RGB o un canal individual. Haz clic para añadir y arrastra para ajustar. **Entrada** y **Salida** permiten fijar el punto en una escala de 0 a 255. Doble clic devuelve el punto a la diagonal. Clic derecho o **Supr** elimina un punto interior. Las curvas se aplican después de **Curva 2** de Exposición. [Curvas de puntos](negative-levels.md#curvas-de-puntos)
-- **Mezclador de color.** En **Color**, activa la herramienta, elige una de las ocho familias y ajusta **Tono**, **Saturación** o **Luminosidad**. Las tres pipetas seleccionan la familia al pulsar sobre un color de la foto. Arrastra arriba o abajo para cambiar su valor y mantén **Mayús** para un ajuste fino. El cambio afecta a ese color en toda la foto. Una muestra entre familias reparte el ajuste y una zona gris o negra se descarta. La luminosidad usa el valor HSV. En **Curvas** se pueden editar las curvas originales, incluidas las personalizadas que el ajuste simplificado no puede representar. Usa esa vista en edición por lotes. [Mezclador](color-mixer.md), [pipetas del mezclador](color-mixer-pipettes.md)
-- **Ruedas de color.** En **Color**, abre **Virado de color** y selecciona **Ruedas de color**. Cada rueda ajusta un rango tonal. El ángulo elige el color y la distancia al centro regula la fuerza. Los manejadores laterales, las flechas y los deslizadores RGB permiten ajustes precisos. Cada rango añade un control de **Luminosidad**. **Intensidad** escala el efecto completo y **Conservar luminosidad** se aplica a la parte cromática. Los perfiles con un método activo guardado lo recuperan. En lotes se usan los deslizadores RGB. [Ruedas de color](color-grading-wheels.md)
-- **Deslizadores de color.** Los degradados muestran el sentido del ajuste en controles de balance, mezclador, virado y otras herramientas. Se actualizan al cambiar el tema. [Inventario de deslizadores](color-slider-changes.md)
+### Revelar y retocar
 
-### Pincel corrector e historial
+#### Curvas y color
 
-Pulsa **J** para activar el **Pincel corrector** y pinta con **Origen automático** para limpiar polvo o pequeñas imperfecciones. **Alt/Opción+clic** permite elegir el origen manualmente. Selecciona una marca con **Mayús+clic** y bórrala con **Supr** o **Retroceso**. Cambia el diámetro con **Cmd+rueda** en macOS o **Ctrl+rueda** en los demás sistemas. Añade **Mayús** para cambiar el suavizado del borde. **H** vuelve a la mano.
+- **Curvas de puntos.** Abre **Exposición → Curvas de puntos** y selecciona la general RGB o un canal individual. Haz clic para añadir un punto y arrástralo para ajustar. **Entrada** y **Salida** permiten fijar sus coordenadas en una escala de 0 a 255. Doble clic devuelve el punto a la diagonal. Clic derecho o **Supr** elimina un punto interior. Puedes restablecer sólo el canal activo o las cuatro curvas y copiarlas con el pegado parcial de perfiles. Se aplican después de **Curva 2** de Exposición y antes de las curvas RGB nativas. También puedes abrir la herramienta desde **Positivado**. [Curvas de puntos](negative-levels.md#curvas-de-puntos)
+- **Mezclador de color.** En **Color**, activa la herramienta, elige una familia (**Rojo**, **Naranja**, **Amarillo**, **Verde**, **Cian**, **Azul**, **Púrpura** o **Magenta**) y ajusta **Tono**, **Saturación** o **Luminosidad**. La luminosidad usa el valor HSV. Los cambios se funden con los colores vecinos. En **Curvas** se pueden editar las curvas originales, incluidas las personalizadas que el ajuste simplificado no puede representar. Usa esa vista en edición por lotes. [Mezclador](color-mixer.md)
+- **Pipetas del mezclador.** Elige la pipeta del ajuste que quieras aplicar, pulsa sobre una zona con color y arrastra verticalmente. Hacia arriba aumenta el valor y hacia abajo lo reduce. Mantén **Mayús** para un ajuste fino. La gama se fija al pulsar y el ajuste actúa sobre esa gama en toda la foto. El programa reparte de forma proporcional una muestra entre dos familias y descarta las zonas grises o negras. Con el modelo actualizado, la selección de color y las curvas comparten una referencia sRGB para que el resultado sea coherente al trabajar con perfiles como ProPhoto o Adobe RGB. Los perfiles antiguos conservan su modelo al abrirse. Si editas de nuevo un ajuste representable con las ocho familias, el mezclador pasa al modelo actual y el efecto puede variar. [Pipetas del mezclador](color-mixer-pipettes.md)
+- **Ruedas de color.** En **Color → Virado de color**, selecciona **Ruedas de color**. Hay una rueda para sombras, una para medios y otra para luces. El ángulo elige el tono y la distancia al centro regula la fuerza. Los dos manejadores laterales cambian fuerza y tono por separado. Puedes usar las flechas, los deslizadores RGB y el control de **Luminosidad** de cada rango. **Intensidad** escala las correcciones y **Preservar luminancia** se aplica al color, de modo que el ajuste manual de luminosidad sigue disponible. **Reiniciar deslizadores** restablece los tres rangos. En lotes se usan los deslizadores RGB. [Ruedas de color](color-grading-wheels.md)
+- **Deslizadores de color.** Los degradados indican el sentido de los cambios en controles como balance de blancos, mezclador de canales, virado, saturación, cromaticidad Lab y aberración cromática. En pares complementarios, la propia barra muestra los dos colores y el punto neutro. El degradado sigue visible al cambiar de tema. [Inventario de deslizadores](color-slider-changes.md)
 
-Un arrastre continuo en las herramientas de edición se registra como un paso, aunque la previsualización se actualice mientras mueves el control. Los arrastres o trazos sucesivos se pueden deshacer individualmente. Usa **Cmd/Ctrl+Z** para deshacer y **Cmd/Ctrl+Mayús+Z** para rehacer. La gestión compartida de arrastres también finaliza el gesto al perder el foco o cerrar la vista. [Historial](history-undo.md), [finalización de arrastres](pointer-interactions.md)
+#### Pincel corrector e historial
 
-## Comparar y gestionar versiones
+1. Abre **Detalle → Eliminación de manchas** o pulsa **J** para activar el **Pincel corrector**. Con **Origen automático**, pinta sobre una mota, una marca o una imperfección. El programa busca textura en una zona cercana y la integra con el color y el borde del destino en un único trazo.
+2. Para elegir la muestra, pulsa **Alt/Opción+clic** sobre el origen y pinta en el destino. Si ya hay una reparación, puedes arrastrar su tirador de origen para corregir la muestra o mover su marcador de destino. **Mayús+clic** selecciona una reparación y **Supr** o **Retroceso** la elimina.
+3. Usa **Cmd+rueda** en macOS o **Ctrl+rueda** para cambiar el tamaño del siguiente trazo. Añade **Mayús** para ajustar el suavizado del borde. El contorno del pincel muestra el tamaño y el alcance del suavizado. **H** vuelve a la herramienta Mano.
 
-### Comparador con divisor
+Las reparaciones se guardan en el PP3 y se aplican en la vista previa y en la exportación. **Borrar todas las correcciones** retira las reparaciones de la foto y queda registrado en el historial. [Pincel corrector en el código](../rtgui/tools/spot.cc), [prueba del pincel](../tools/test_spot_brush_ui.cc)
 
-Activa el icono junto al comparador anterior. A la izquierda se prepara una vista neutra con el balance de cámara, que muestra el negativo si la foto está invertida en el lado derecho. A la derecha está la edición actual. Ambos lados comparten geometría, zoom y desplazamiento. Arrastra la línea o el tirador central y haz doble clic para centrarla.
+Cada arrastre de un deslizador o una curva y cada trazo del pincel se registra como un paso al terminar. Dos arrastres consecutivos en el mismo control se pueden deshacer por separado. Usa **Cmd/Ctrl+Z** para deshacer y **Cmd/Ctrl+Mayús+Z** para rehacer. El gesto también se cierra al soltar fuera del control o si la ventana pierde el foco, conservando el último ajuste. [Historial](history-undo.md), [finalización de arrastres](pointer-interactions.md)
 
-La referencia se prepara en segundo plano después de la primera vista y se aplaza mientras continúa la autoconversión. La activación manual pide que se prepare sin esa espera. Si aún no está lista, se muestra **Preparando original…**. Cuando está lista, se reutiliza al alternar y al editar el tono. Un cambio de geometría o del perfil de pantalla puede requerir otro cálculo. Puedes volver al comparador de historial de dos vistas con su botón original. La comparación sólo cambia la presentación del editor. [Comparador](image-comparison.md)
+### Comparar y gestionar versiones
 
-### Copias virtuales y miniaturas
+#### Comparador con divisor
+
+Activa el icono con divisor junto al botón de **Antes/Después**. A la izquierda aparece un revelado neutro con el balance de cámara y a la derecha la edición actual. Esto también permite comparar contra el negativo sin invertir si lo estás positivando. Los dos lados comparten giro, recorte, zoom y encuadre. Arrastra la línea para ver más de un lado o haz doble clic para centrarla.
+
+La referencia se prepara en segundo plano cuando el editor queda libre. Si activas el comparador antes, el programa solicita la referencia en ese momento y muestra **Preparando original…** mientras la calcula. Una vez lista se reutiliza al alternar y mientras cambias el color o el tono. Si cambias la geometría o el perfil de pantalla, puede recalcularse. El botón original permite volver al comparador de historial en dos paneles. Ambos modos son herramientas de visualización del editor. [Comparador](image-comparison.md)
+
+#### Copias virtuales y miniaturas
 
 1. En el menú contextual de la miniatura, elige **Crear copia virtual**. También puedes duplicar una copia. Las miniaturas llevan un icono de dos fotos y conservan sus propios ajustes, calificaciones y etiquetas.
-2. Edita y exporta cada versión por separado. El archivo de imagen es compartido. El PP3 de cada copia se guarda junto al original con un número y un identificador único. Si trasladas el RAW fuera de la aplicación, lleva también esos PP3.
+2. Edita y exporta cada versión por separado. Por ejemplo, puedes probar un virado frío y otro cálido a partir del mismo RAW. El PP3 de cada copia se guarda junto al original con un número y un identificador único. Al mover o renombrar una foto desde el navegador del programa, sus perfiles de copia la acompañan. Si trasladas el RAW desde Finder o el explorador, lleva también esos PP3.
 3. **Mostrar en Finder** o **Mostrar en carpeta** localiza el RAW. **Eliminar copia digital** retira sólo el perfil de la copia y su caché. **Mover la imagen a la papelera** usa la papelera interna de RawTherapee. La eliminación permanente del RAW está en las operaciones avanzadas y elimina sus copias asociadas.
 
-La cola conserva una instantánea del revelado y puede exportar una copia ya eliminada si sigue disponible el RAW. Los nombres automáticos incluyen un sufijo de copia. Un marco identifica el documento activo aunque la selección del navegador sea otra. **Opción+B** en macOS oculta o muestra la tira del editor.
+La cola conserva una instantánea del revelado y puede exportar una copia ya eliminada si sigue disponible el RAW. Los nombres automáticos incluyen un sufijo de copia. Un marco identifica el documento activo, original o copia, aunque la selección del navegador sea otra. Usa **Alt+B** (**Opción+B** en macOS) para ocultar o mostrar la tira del editor. [Copias virtuales](virtual-copies.md)
 
-Las miniaturas procesadas reflejan la edición y se guardan en caché, incluida la orientación de las copias. La galería prioriza las entradas visibles y marca las que esperan una actualización con una capa gris y un indicador giratorio. Al abrir una foto, su miniatura deja de mostrar ese indicador. [Copias virtuales](virtual-copies.md), [miniaturas y rendimiento](editor-performance.md)
+#### Navegación y previsualización
 
-## Capturar con Hotfolder
+- **Miniaturas fieles y persistentes.** Las fotos editadas utilizan una miniatura con su revelado y orientación. El programa la prepara en segundo plano y da prioridad a las entradas visibles. La guarda para reutilizarla al volver a la carpeta o reiniciar. Puedes conservar la preferencia **Mostrar miniatura JPEG embebida si el raw no se ha editado** para ver el JPEG de cámara en los RAW sin ajustes. [Miniaturas fieles](editor-performance.md#miniaturas-fieles-al-revelado)
+- **Indicador de actualización.** La capa gris y la rueda indican que una miniatura visible aún espera la imagen de sus ajustes actuales. La foto abierta en el editor queda fuera del sombreado. Cambiar el tamaño de las miniaturas reutiliza la previsualización disponible. [Indicador de miniaturas](editor-performance.md#indicador-de-ajustes-pendientes-en-las-miniaturas)
+- **Desplazamiento con zoom.** Al mover una imagen ampliada con la mano, se conserva el detalle ya dibujado en la parte que sigue visible. Las zonas nuevas se rellenan con la vista general hasta que se actualiza el detalle. El motor calcula las reparaciones del pincel en sus regiones de origen y destino antes de reducirlas, para mantener el retoque visible tanto en la vista detallada como en la reducida. [Desplazamiento en el código](../rtgui/panningpreview.h), [procesado del pincel](../rtengine/spot.cc)
+- **Histogramas del editor.** El histograma de croma, luminosidad y RGB se calcula en una sola pasada. La interfaz agrupa las actualizaciones pendientes y muestra la última, incluso al cambiar rápido de foto. Esta optimización es automática y conserva los recuentos. [Histogramas y mediciones](editor-performance.md#cambios)
+
+### Capturar con Hotfolder
 
 1. Abre **Hotfolder** en la barra lateral, por encima del navegador. Selecciona la carpeta local donde el programa de captura deja los RAW.
-2. Elige **Sin autoconversión (solo importar)**, **Autoconversión: Color** o **Autoconversión: Blanco y negro**. En autoconversión puedes configurar borde, protecciones, acabado y detalle. **Usar ajustes actuales de positivado** copia la configuración de la foto abierta. Cada captura conserva la configuración vigente cuando se detecta y calcula sus propios niveles.
+2. Elige **Sin autoconversión (solo importar)** para capturas digitales normales. Si estás digitalizando negativos, elige **Autoconversión: Color** o **Autoconversión: Blanco y negro**. En esos modos puedes configurar borde, protecciones, acabado y detalle. **Usar ajustes actuales de positivado** copia la configuración de la foto abierta. Cada captura conserva la configuración vigente cuando se detecta y calcula sus propios niveles.
 3. Pulsa **Iniciar** antes de hacer las capturas. De forma predeterminada el archivo debe pasar dos segundos sin cambios para que el programa intente leerlo. Se detectan RAW nuevos en esa carpeta. Con **Seguir la última captura** se abre la última foto procesada en el editor. Desmárcalo para revisar otra foto mientras sigue la importación.
 4. Usa **Pausar** para seguir detectando capturas y dejar los trabajos en espera. **Continuar** reactiva el procesamiento. **Detener** guarda los pendientes para recuperarlos mediante **Reanudar capturas pendientes guardadas**. **Reintentar errores** repite los que fallaron. Si se desconecta o cambia la carpeta, la sesión se pausa hasta que recuperes la original o inicies una nueva sesión.
 
-La autoconversión escribe un PP3 junto al RAW y actualiza la miniatura. Omite las imágenes con ajustes existentes y las que están abiertas o cambiaron durante la preparación. El modo de importación usa el perfil habitual de la foto. Hotfolder conserva los originales y prepara el revelado. Para obtener JPG o TIFF usa **Guardar como** o la **Cola**. La conversión de Hotfolder mide sobre su propia previsualización y puede dar un Auto ligeramente distinto al del editor. [Hotfolder](hotfolder.md)
+En **solo importar**, la foto entra en la galería con su perfil habitual o con sus ajustes guardados. El programa de la cámara sigue escribiendo las capturas y Hotfolder las detecta y abre si está activado el seguimiento. Puedes dejar la sesión en marcha mientras editas otra foto. El guardado de perfiles, la edición y la exportación se hacen desde sus controles habituales. [Importación sin autoconversión](hotfolder.md#captura-sin-autoconversión)
 
-## Exportar JPG y usar la cola
+La autoconversión escribe un PP3 junto al RAW y actualiza la miniatura. Omite las imágenes con ajustes existentes y las que están abiertas o cambiaron durante la preparación. Hotfolder conserva los originales y prepara el revelado. Para obtener JPG o TIFF usa **Guardar como** o la **Cola**. La conversión de Hotfolder mide sobre su propia previsualización y puede dar un Auto ligeramente distinto al del editor. [Hotfolder](hotfolder.md)
+
+### Exportar JPG y usar la cola
 
 1. Abre **Guardar como** desde la barra del editor y elige **JPG**. En **Lado más largo (px)** escribe, por ejemplo, **2400** para que el lado mayor del archivo final mida 2400 píxeles. Con **0** se usa el tamaño resultante de los ajustes de edición.
-2. Elige calidad y submuestreo. **Peso estimado** muestra un intervalo calculado con el codificador JPG desde una previsualización disponible. Si todavía no hay una muestra adecuada, el panel lo indica. El grano, el enfoque, los perfiles y los metadatos pueden cambiar el peso final.
-3. Guarda inmediatamente o envía el trabajo a la **Cola**. Para aplicar las opciones de esa entrada, activa **Forzar opciones de guardado** al encolarla. Para usar la configuración común de la cola, desmarca la casilla. Usa el interruptor de inicio de la cola para procesar las entradas.
+2. Elige calidad y submuestreo. **Peso estimado** muestra un intervalo calculado con el codificador JPG. Se aprovecha la previsualización preparada y, si falta, se intenta generar una muestra reducida en segundo plano. Los cambios de calidad y tamaño reutilizan esa muestra. El grano, el enfoque, los perfiles y los metadatos pueden cambiar el peso final.
+3. Guarda inmediatamente o envía el trabajo a la **Cola**. Para aplicar las opciones de esa entrada, activa **Forzar opciones de guardado** al encolarla. Para usar la configuración común de la cola, desmarca la casilla. El panel de formato de la cola estima el peso para la entrada seleccionada o para la primera si ninguna está seleccionada. Usa el interruptor de inicio para procesar las entradas.
 
-El lado largo se aplica sobre la composición final, con su proporción, recorte y marco cuando corresponda. Se guarda como opción de JPG. La cola conserva los ajustes de la entrada y permite reintentar un trabajo tras resolver un error de salida. TIFF y PNG usan sus propios controles de formato. [Validación de JPG y del flujo clásico](workflow-dec17-validation.md#exportación-y-precisión-del-peso), [formato y cola en el código](../rtgui/batchqueuepanel.cc)
+El lado largo se aplica sobre la composición final con su proporción, recorte y marco. Se guarda como opción de JPG y los ajustes de revelado quedan disponibles para otras exportaciones. Si el tamaño solicitado es demasiado grande, el programa pide un valor menor. Si falla la escritura en la cola, revisa el destino y vuelve a iniciar el trabajo que quedó pendiente. TIFF y PNG usan sus propios controles de formato. [Validación de JPG](workflow-dec17-validation.md#exportación-y-precisión-del-peso), [prueba de guardado y cola](../tools/test_jpeg_export_ui.cc)
 
 ## Rendimiento, compatibilidad y pruebas
 
 - **Conversión más fluida.** La última fase de Auto reutiliza el RAW y su demosaico cuando el cambio sólo afecta al positivo. Si cambian parámetros de sensor, óptica u otros datos que afectan a ese cálculo, el motor los vuelve a procesar. La referencia neutra del comparador usa un único trabajador de carga y libera sus recursos al ocultar o cerrar la vista. Los tiempos dependen del RAW, el método de demosaico y el estado de la caché. [Fluidez del editor](editor-performance.md), [validación del flujo clásico](classic-workflow-validation.md)
-- **Menos trabajo al navegar.** Se reutilizan las tablas de niveles y las miniaturas válidas. Las entregas asíncronas agrupan histogramas pendientes y transportan copias de los datos que la interfaz dibuja. Hotfolder limita el número de RAW decodificados en espera y reduce el trabajo en reposo. [Rendimiento](editor-performance.md), [CPU, memoria y disco](resource-efficiency.md)
+- **Procesamiento y memoria.** Las tablas de las curvas de puntos se reutilizan al ajustar otras herramientas y los canales con curvas iguales las comparten. Las tablas de niveles del positivado también se reutilizan mientras sean válidas. Hotfolder limita los resultados RAW decodificados en espera y reduce el trabajo en reposo. [Curvas y recursos](resource-efficiency.md#ampliación-del-27-de-noviembre-limpieza-y-previsualización), [rendimiento del editor](editor-performance.md)
 - **Perfiles e historial.** Los ajustes nuevos se guardan en los PP3 cuando son parte del revelado. Las herramientas vinculadas comparten los valores ya existentes de Exposición y niveles. Los controles que ya existían conservan su compatibilidad con los perfiles anteriores; una versión anterior de RawTherapee puede ignorar funciones nuevas del PP3.
 - **macOS.** El empaquetado incluye los cargadores y recursos GTK que necesita la aplicación, como iconos y traducciones. Los resuelve dentro del paquete trasladado y usa rutas temporales cuando el cargador las necesita. CMake detecta el OpenMP de Homebrew con Apple Clang y el informe de compilación indica si está disponible. [Empaquetado](workflow-dec17-validation.md#pruebas-ejecutadas), [dependencias](../cmake/Dependencies.cmake)
 
