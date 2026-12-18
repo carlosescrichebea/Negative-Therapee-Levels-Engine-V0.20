@@ -1,0 +1,101 @@
+/* Negative levels: complementary-color guides, scoped to this tool only. */
+.negative-levels-channel scale trough {
+    min-height: 0.5em;
+    background-color: transparent;
+}
+.negative-levels-red scale trough {
+    background-image: linear-gradient(to right, #36c9cf, #909090, #ed6262);
+}
+.negative-levels-green scale trough {
+    background-image: linear-gradient(to right, #cc65cc, #909090, #64c86c);
+}
+.negative-levels-blue scale trough {
+    background-image: linear-gradient(to right, #dfcc59, #909090, #6287e5);
+}
+.negative-levels-mono scale trough {
+    background-image: linear-gradient(to right, #202020, #929292, #eeeeee);
+}
+/* Black and white points move toward the complementary color as they increase. */
+.negative-levels-red.negative-levels-endpoint scale trough {
+    background-image: linear-gradient(to left, #36c9cf, #909090, #ed6262);
+}
+.negative-levels-green.negative-levels-endpoint scale trough {
+    background-image: linear-gradient(to left, #cc65cc, #909090, #64c86c);
+}
+.negative-levels-blue.negative-levels-endpoint scale trough {
+    background-image: linear-gradient(to left, #dfcc59, #909090, #6287e5);
+}
+.negative-levels-mono.negative-levels-endpoint scale trough {
+    background-image: linear-gradient(to left, #202020, #929292, #eeeeee);
+}
+.negative-levels-channel scale trough highlight {
+    background-image: none;
+    background-color: transparent;
+    box-shadow: none;
+}
+.negative-levels-channel scale:disabled trough {
+    opacity: 0.45;
+}
+
+/* Presentation shared by both negative tools; inherit the active theme colors. */
+.negative-workflow .negative-section-title label {
+    font-weight: 600;
+}
+
+/* Keep optional controls in the same visual plane as the surrounding ones. */
+#NegativeDetails,
+#NegativeDetails > #MyExpanderTitle,
+#NegativeDetails > #ExpanderBox2,
+#NegativeDetails > #ExpanderBox2 > box {
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    background-color: transparent;
+    background-image: none;
+    margin: 0;
+    padding: 0;
+}
+#NegativeDetails > #MyExpanderTitle > box {
+    margin: 0;
+    padding: 0.3em 0;
+}
+#NegativeDetails.negative-raw-wb > #ExpanderBox2 > box {
+    padding-top: 0.9em;
+    padding-bottom: 0.9em;
+}
+#NegativeDetails > #MyExpanderTitle label {
+    font-size: 1em;
+    font-weight: normal;
+    margin: 0;
+    padding: 0;
+}
+#NegativeDetails > #MyExpanderTitle > box > image {
+    margin: 0 0.4em 0 0;
+    padding: 0;
+}
+#NegativeDetails > #MyExpanderTitle .negative-section-title > image {
+    margin: 0;
+    padding: 0;
+}
+#MyExpander .negative-workflow button.negative-primary {
+    font-weight: 600;
+    min-height: 2em;
+    padding: 0.2em 0.45em;
+    background-image: none;
+    background-color: alpha(currentColor, 0.10);
+    border-color: alpha(currentColor, 0.45);
+}
+#MyExpander .negative-workflow button.negative-primary:hover {
+    background-color: alpha(currentColor, 0.18);
+}
+#MyExpander .negative-workflow button.negative-primary:active {
+    background-color: alpha(currentColor, 0.24);
+}
+#MyExpander .negative-workflow button.negative-primary:disabled {
+    background-color: alpha(currentColor, 0.04);
+    border-color: alpha(currentColor, 0.16);
+}
+#MyExpander .negative-workflow button.negative-action {
+    padding: 0.12em 0.4em;
+}
+

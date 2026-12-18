@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+  <g stroke="#ccc" stroke-width="1.2" stroke-linejoin="round" opacity=".85">
+    <rect x="1.5" y="2" width="13" height="12" rx="1.5" fill="none"/>
+    <path d="M5 2v12M11 2v12" fill="none"/>
+    <path d="M5 3h6v10z" fill="#ccc" stroke="none"/>
+    <path d="M2 5h2M2 8h2M2 11h2M12 5h2M12 8h2M12 11h2"/>
+  </g>
+</svg>

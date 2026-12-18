@@ -1,0 +1,5 @@
+/* GTK's checkbox label margin is redundant after an inline icon. */
+checkbutton.hotfolder-icon-check label {
+    margin: 0;
+    padding: 0;
+}

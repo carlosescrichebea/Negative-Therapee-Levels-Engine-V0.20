@@ -1,0 +1,786 @@
+[
+  {
+    "file": "rtgui/controlspotpanel.cc",
+    "control": "balan_",
+    "label": "Balance ab-L (ΔE)",
+    "gradient": "amarillo → claro",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/controlspotpanel.cc",
+    "control": "colorde_",
+    "label": "Color vista previa ΔE - intensidad",
+    "gradient": "azul/amarillo → gris → gris/verde",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/controlspotpanel.cc",
+    "control": "lumask_",
+    "label": "Color de fondo para las máscaras de luminancia y color",
+    "gradient": "amarillo → gris",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/blackwhite.cc",
+    "control": "gammaBlue",
+    "label": "Gamma azul",
+    "gradient": "amarillo → gris → azul",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/blackwhite.cc",
+    "control": "gammaGreen",
+    "label": "Gamma verde",
+    "gradient": "magenta → gris → verde",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/blackwhite.cc",
+    "control": "gammaRed",
+    "label": "Gamma roja",
+    "gradient": "cian → gris → rojo",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/blackwhite.cc",
+    "control": "mixerBlue",
+    "label": "Mezcla B/N: azul",
+    "gradient": "oscuro → azul → claro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/blackwhite.cc",
+    "control": "mixerCyan",
+    "label": "Mezcla B/N: cian",
+    "gradient": "oscuro → cian → claro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/blackwhite.cc",
+    "control": "mixerGreen",
+    "label": "Mezcla B/N: verde",
+    "gradient": "oscuro → verde → claro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/blackwhite.cc",
+    "control": "mixerMagenta",
+    "label": "Mezcla B/N: magenta",
+    "gradient": "oscuro → magenta → claro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/blackwhite.cc",
+    "control": "mixerOrange",
+    "label": "Mezcla B/N: naranja",
+    "gradient": "oscuro → naranja → claro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/blackwhite.cc",
+    "control": "mixerPurple",
+    "label": "Mezcla B/N: púrpura",
+    "gradient": "oscuro → púrpura → claro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/blackwhite.cc",
+    "control": "mixerRed",
+    "label": "Mezcla B/N: rojo",
+    "gradient": "oscuro → rojo → claro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/blackwhite.cc",
+    "control": "mixerYellow",
+    "label": "Mezcla B/N: amarillo",
+    "gradient": "oscuro → amarillo → claro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/cacorrection.cc",
+    "control": "blue",
+    "label": "Azul",
+    "gradient": "amarillo → azul",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/cacorrection.cc",
+    "control": "red",
+    "label": "Rojo",
+    "gradient": "cian → rojo",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/chmixer.cc",
+    "control": "blue[0]",
+    "label": "Salida azul: contribución rojo",
+    "gradient": "amarillo → gris → azul",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/chmixer.cc",
+    "control": "blue[1]",
+    "label": "Salida azul: contribución verde",
+    "gradient": "amarillo → gris → azul",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/chmixer.cc",
+    "control": "blue[2]",
+    "label": "Salida azul: contribución azul",
+    "gradient": "amarillo → gris → azul",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/chmixer.cc",
+    "control": "green[0]",
+    "label": "Salida verde: contribución rojo",
+    "gradient": "magenta → gris → verde",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/chmixer.cc",
+    "control": "green[1]",
+    "label": "Salida verde: contribución verde",
+    "gradient": "magenta → gris → verde",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/chmixer.cc",
+    "control": "green[2]",
+    "label": "Salida verde: contribución azul",
+    "gradient": "magenta → gris → verde",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/chmixer.cc",
+    "control": "red[0]",
+    "label": "Salida rojo: contribución rojo",
+    "gradient": "cian → gris → rojo",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/chmixer.cc",
+    "control": "red[1]",
+    "label": "Salida rojo: contribución verde",
+    "gradient": "cian → gris → rojo",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/chmixer.cc",
+    "control": "red[2]",
+    "label": "Salida rojo: contribución azul",
+    "gradient": "cian → gris → rojo",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/colorappearance.cc",
+    "control": "chroma",
+    "label": "Croma",
+    "gradient": "gris → espectro multicolor",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/colorappearance.cc",
+    "control": "colorhblue",
+    "label": "Tono: azul",
+    "gradient": "tonos vecinos alrededor de azul",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/colorappearance.cc",
+    "control": "colorhgreen",
+    "label": "Tono: verde",
+    "gradient": "tonos vecinos alrededor de verde",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/colorappearance.cc",
+    "control": "colorhred",
+    "label": "Tono: rojo",
+    "gradient": "tonos vecinos alrededor de rojo",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/colorappearance.cc",
+    "control": "greenout",
+    "label": "Matiz de salida",
+    "gradient": "verde → magenta",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/colorappearance.cc",
+    "control": "greensc",
+    "label": "Matiz de la escena",
+    "gradient": "magenta → verde",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/colorappearance.cc",
+    "control": "jlight",
+    "label": "Luminosidad J",
+    "gradient": "oscuro → claro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/colorappearance.cc",
+    "control": "mchroma",
+    "label": "Colorido",
+    "gradient": "gris → espectro multicolor",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/colorappearance.cc",
+    "control": "qbright",
+    "label": "Brillo Q",
+    "gradient": "oscuro → claro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/colorappearance.cc",
+    "control": "schroma",
+    "label": "Saturación",
+    "gradient": "gris → espectro multicolor",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/colorappearance.cc",
+    "control": "schromablue",
+    "label": "Saturación: azul",
+    "gradient": "gris → azul",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/colorappearance.cc",
+    "control": "schromagreen",
+    "label": "Saturación: verde",
+    "gradient": "gris → verde",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/colorappearance.cc",
+    "control": "schromared",
+    "label": "Saturación: rojo",
+    "gradient": "gris → rojo",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/colorappearance.cc",
+    "control": "tempout",
+    "label": "Temperatura de salida",
+    "gradient": "amarillo → azul",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/colorappearance.cc",
+    "control": "tempsc",
+    "label": "Temperatura de la escena",
+    "gradient": "azul → amarillo",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/colortoning.cc",
+    "control": "bluehigh",
+    "label": "Luces: azul",
+    "gradient": "amarillo → gris → azul",
+    "change": "Degradado existente: compatibilidad de temas corregida"
+  },
+  {
+    "file": "rtgui/tools/colortoning.cc",
+    "control": "bluelow",
+    "label": "Sombras: azul",
+    "gradient": "amarillo → gris → azul",
+    "change": "Degradado existente: compatibilidad de temas corregida"
+  },
+  {
+    "file": "rtgui/tools/colortoning.cc",
+    "control": "bluemed",
+    "label": "Tonos medios: azul",
+    "gradient": "amarillo → gris → azul",
+    "change": "Degradado existente: compatibilidad de temas corregida"
+  },
+  {
+    "file": "rtgui/tools/colortoning.cc",
+    "control": "gradingLuminance[0]",
+    "label": "Sombras: luminosidad",
+    "gradient": "oscuro → gris → claro",
+    "change": "Degradado existente: compatibilidad de temas corregida"
+  },
+  {
+    "file": "rtgui/tools/colortoning.cc",
+    "control": "gradingLuminance[1]",
+    "label": "Tonos medios: luminosidad",
+    "gradient": "oscuro → gris → claro",
+    "change": "Degradado existente: compatibilidad de temas corregida"
+  },
+  {
+    "file": "rtgui/tools/colortoning.cc",
+    "control": "gradingLuminance[2]",
+    "label": "Luces: luminosidad",
+    "gradient": "oscuro → gris → claro",
+    "change": "Degradado existente: compatibilidad de temas corregida"
+  },
+  {
+    "file": "rtgui/tools/colortoning.cc",
+    "control": "greenhigh",
+    "label": "Luces: verde",
+    "gradient": "magenta → gris → verde",
+    "change": "Degradado existente: compatibilidad de temas corregida"
+  },
+  {
+    "file": "rtgui/tools/colortoning.cc",
+    "control": "greenlow",
+    "label": "Sombras: verde",
+    "gradient": "magenta → gris → verde",
+    "change": "Degradado existente: compatibilidad de temas corregida"
+  },
+  {
+    "file": "rtgui/tools/colortoning.cc",
+    "control": "greenmed",
+    "label": "Tonos medios: verde",
+    "gradient": "magenta → gris → verde",
+    "change": "Degradado existente: compatibilidad de temas corregida"
+  },
+  {
+    "file": "rtgui/tools/colortoning.cc",
+    "control": "redhigh",
+    "label": "Luces: rojo",
+    "gradient": "cian → gris → rojo",
+    "change": "Degradado existente: compatibilidad de temas corregida"
+  },
+  {
+    "file": "rtgui/tools/colortoning.cc",
+    "control": "redlow",
+    "label": "Sombras: rojo",
+    "gradient": "cian → gris → rojo",
+    "change": "Degradado existente: compatibilidad de temas corregida"
+  },
+  {
+    "file": "rtgui/tools/colortoning.cc",
+    "control": "redmed",
+    "label": "Tonos medios: rojo",
+    "gradient": "cian → gris → rojo",
+    "change": "Degradado existente: compatibilidad de temas corregida"
+  },
+  {
+    "file": "rtgui/tools/fattaltonemap.cc",
+    "control": "anchor",
+    "label": "Anclaje",
+    "gradient": "oscuro → claro",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/filmnegative.cc",
+    "control": "blueBalance",
+    "label": "Frío/Cálido",
+    "gradient": "azul → amarillo",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/filmnegative.cc",
+    "control": "greenBalance",
+    "label": "Magenta/Verde",
+    "gradient": "magenta → verde",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/filmnegative.cc",
+    "control": "outputLevel",
+    "label": "Nivel de salida del negativo",
+    "gradient": "oscuro → claro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/hsvequalizer.cc",
+    "control": "mixerAdjusters[0]",
+    "label": "Tono del color seleccionado",
+    "gradient": "adaptado al color seleccionado",
+    "change": "Degradado existente: compatibilidad de temas corregida"
+  },
+  {
+    "file": "rtgui/tools/hsvequalizer.cc",
+    "control": "mixerAdjusters[1]",
+    "label": "Saturación del color seleccionado",
+    "gradient": "adaptado al color seleccionado",
+    "change": "Degradado existente: compatibilidad de temas corregida"
+  },
+  {
+    "file": "rtgui/tools/hsvequalizer.cc",
+    "control": "mixerAdjusters[2]",
+    "label": "Luminosidad del color seleccionado",
+    "gradient": "adaptado al color seleccionado",
+    "change": "Degradado existente: compatibilidad de temas corregida"
+  },
+  {
+    "file": "rtgui/tools/labcurve.cc",
+    "control": "brightness",
+    "label": "Brillo Lab",
+    "gradient": "oscuro → claro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/labcurve.cc",
+    "control": "chromaticity",
+    "label": "Cromaticidad Lab",
+    "gradient": "gris → espectro multicolor",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/locallabtools.cc",
+    "control": "adjblur",
+    "label": "Ecualizador Azul-Amarillo/Rojo-Verde",
+    "gradient": "azul/amarillo → gris → rojo/verde",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/locallabtools.cc",
+    "control": "fatanchor",
+    "label": "Anclaje",
+    "gradient": "oscuro → claro",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/locallabtools.cc",
+    "control": "fatanchorSH",
+    "label": "Anclaje",
+    "gradient": "oscuro → claro",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/locallabtools.cc",
+    "control": "merlucol",
+    "label": "Luminancia",
+    "gradient": "oscuro → claro",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/locallabtools.cc",
+    "control": "noiselequal",
+    "label": "Ecualizador blanco-negro",
+    "gradient": "claro → oscuro",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/locallabtools.cc",
+    "control": "warm",
+    "label": "Cálido/Frío y Artefactos  de color",
+    "gradient": "azul → naranja",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/locallabtools2.cc",
+    "control": "catad",
+    "label": "Adaptación cromática - Cat16",
+    "gradient": "azul → naranja",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/locallabtools2.cc",
+    "control": "catadcie",
+    "label": "Adaptación cromática - Cat16",
+    "gradient": "azul → naranja",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/locallabtools2.cc",
+    "control": "offset",
+    "label": "Desplazamiento",
+    "gradient": "oscuro → claro",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/locallabtools2.cc",
+    "control": "sigmoidthcie",
+    "label": "Umbral (punto gris)",
+    "gradient": "oscuro → claro",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/locallabtools2.cc",
+    "control": "sigmoidthcie12",
+    "label": "Umbral (Punto gris)",
+    "gradient": "oscuro → claro",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/locallabtools2.cc",
+    "control": "sigmoidthjzcie",
+    "label": "Umbral (punto gris)",
+    "gradient": "oscuro → claro",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/locallabtools2.cc",
+    "control": "sigmoidthjzcie12",
+    "label": "Umbral (Punto gris)",
+    "gradient": "oscuro → claro",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/locallabtools2.cc",
+    "control": "skewsig",
+    "label": "Asimetría de la sigmoide",
+    "gradient": "oscuro → claro",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/negativelevels.cc",
+    "control": "black[0]",
+    "label": "Negros: rojo",
+    "gradient": "rojo → gris → cian; gris en modo B/N",
+    "change": "Migrado del CSS del tema al control común"
+  },
+  {
+    "file": "rtgui/tools/negativelevels.cc",
+    "control": "black[1]",
+    "label": "Negros: verde",
+    "gradient": "verde → gris → magenta; gris en modo B/N",
+    "change": "Migrado del CSS del tema al control común"
+  },
+  {
+    "file": "rtgui/tools/negativelevels.cc",
+    "control": "black[2]",
+    "label": "Negros: azul",
+    "gradient": "azul → gris → amarillo; gris en modo B/N",
+    "change": "Migrado del CSS del tema al control común"
+  },
+  {
+    "file": "rtgui/tools/negativelevels.cc",
+    "control": "gamma[0]",
+    "label": "Tonos medios: rojo",
+    "gradient": "cian → gris → rojo; gris en modo B/N",
+    "change": "Migrado del CSS del tema al control común"
+  },
+  {
+    "file": "rtgui/tools/negativelevels.cc",
+    "control": "gamma[1]",
+    "label": "Tonos medios: verde",
+    "gradient": "magenta → gris → verde; gris en modo B/N",
+    "change": "Migrado del CSS del tema al control común"
+  },
+  {
+    "file": "rtgui/tools/negativelevels.cc",
+    "control": "gamma[2]",
+    "label": "Tonos medios: azul",
+    "gradient": "amarillo → gris → azul; gris en modo B/N",
+    "change": "Migrado del CSS del tema al control común"
+  },
+  {
+    "file": "rtgui/tools/negativelevels.cc",
+    "control": "global[0]",
+    "label": "Negros globales",
+    "gradient": "claro → oscuro",
+    "change": "Migrado del CSS del tema al control común"
+  },
+  {
+    "file": "rtgui/tools/negativelevels.cc",
+    "control": "global[1]",
+    "label": "Tonos medios globales",
+    "gradient": "oscuro → claro",
+    "change": "Migrado del CSS del tema al control común"
+  },
+  {
+    "file": "rtgui/tools/negativelevels.cc",
+    "control": "global[2]",
+    "label": "Blancos globales",
+    "gradient": "claro → oscuro",
+    "change": "Migrado del CSS del tema al control común"
+  },
+  {
+    "file": "rtgui/tools/negativelevels.cc",
+    "control": "white[0]",
+    "label": "Blancos: rojo",
+    "gradient": "rojo → gris → cian; gris en modo B/N",
+    "change": "Migrado del CSS del tema al control común"
+  },
+  {
+    "file": "rtgui/tools/negativelevels.cc",
+    "control": "white[1]",
+    "label": "Blancos: verde",
+    "gradient": "verde → gris → magenta; gris en modo B/N",
+    "change": "Migrado del CSS del tema al control común"
+  },
+  {
+    "file": "rtgui/tools/negativelevels.cc",
+    "control": "white[2]",
+    "label": "Blancos: azul",
+    "gradient": "azul → gris → amarillo; gris en modo B/N",
+    "change": "Migrado del CSS del tema al control común"
+  },
+  {
+    "file": "rtgui/tools/rawcacorrection.cc",
+    "control": "caBlue",
+    "label": "Azul",
+    "gradient": "amarillo → azul",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/rawcacorrection.cc",
+    "control": "caRed",
+    "label": "Rojo",
+    "gradient": "cian → rojo",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/shadowshighlights.cc",
+    "control": "highlights",
+    "label": "Luces",
+    "gradient": "claro → oscuro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/shadowshighlights.cc",
+    "control": "shadows",
+    "label": "Sombras",
+    "gradient": "oscuro → claro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/tonecurve.cc",
+    "control": "black",
+    "label": "Punto negro",
+    "gradient": "claro → oscuro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/tonecurve.cc",
+    "control": "brightness",
+    "label": "Brillo",
+    "gradient": "oscuro → claro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/tonecurve.cc",
+    "control": "expcomp",
+    "label": "Compensación de exposición",
+    "gradient": "oscuro → claro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/tonecurve.cc",
+    "control": "hlcompr",
+    "label": "Compresión de luces",
+    "gradient": "claro → oscuro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/tonecurve.cc",
+    "control": "saturation",
+    "label": "Saturación",
+    "gradient": "gris → espectro multicolor",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/tonecurve.cc",
+    "control": "shcompr",
+    "label": "Compresión de sombras",
+    "gradient": "oscuro → claro",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/vibrance.cc",
+    "control": "pastels",
+    "label": "Intensidad de tonos pastel",
+    "gradient": "gris → espectro multicolor",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/vibrance.cc",
+    "control": "saturated",
+    "label": "Intensidad de tonos saturados",
+    "gradient": "gris → espectro multicolor",
+    "change": "Degradado añadido"
+  },
+  {
+    "file": "rtgui/tools/wavelet.cc",
+    "control": "balchrom",
+    "label": "Ecualizador reducc. ruido Azul-amarillo/Rojo-verde",
+    "gradient": "azul/amarillo → gris → rojo/verde",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/wavelet.cc",
+    "control": "ballum",
+    "label": "Ecualizador reducc. ruido Blanco-Negro",
+    "gradient": "claro → oscuro",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/wavelet.cc",
+    "control": "bluehigh",
+    "label": "Azul–amarillo: luces",
+    "gradient": "azul → amarillo",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/wavelet.cc",
+    "control": "bluelow",
+    "label": "Azul–amarillo: sombras",
+    "gradient": "azul → amarillo",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/wavelet.cc",
+    "control": "bluemed",
+    "label": "Azul–amarillo: tonos medios",
+    "gradient": "azul → amarillo",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/wavelet.cc",
+    "control": "greenhigh",
+    "label": "Verde–magenta: luces",
+    "gradient": "verde → magenta",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/wavelet.cc",
+    "control": "greenlow",
+    "label": "Verde–magenta: sombras",
+    "gradient": "verde → magenta",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/wavelet.cc",
+    "control": "greenmed",
+    "label": "Verde–magenta: tonos medios",
+    "gradient": "verde → magenta",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/wavelet.cc",
+    "control": "offset",
+    "label": "Desplazamiento",
+    "gradient": "oscuro → claro",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/whitebalance.cc",
+    "control": "equal",
+    "label": "Ecualizador Azul/Rojo",
+    "gradient": "azul → rojo",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/whitebalance.cc",
+    "control": "green",
+    "label": "Tinte",
+    "gradient": "magenta → verde",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/whitebalance.cc",
+    "control": "temp",
+    "label": "Temperatura",
+    "gradient": "azul → amarillo",
+    "change": "Círculos sustituidos por degradado"
+  },
+  {
+    "file": "rtgui/tools/whitebalance.cc",
+    "control": "tempBias",
+    "label": "Sesgo de temperatura en AWB",
+    "gradient": "azul → amarillo",
+    "change": "Círculos sustituidos por degradado"
+  }
+]
