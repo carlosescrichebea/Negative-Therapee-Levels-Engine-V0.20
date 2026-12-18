@@ -1,15 +1,15 @@
-# NT 0.20 Classic Engine
+# Negative Therapee Levels Engine V0.20
 
 Edición basada en [RawTherapee 5.13](https://github.com/RawTherapee/RawTherapee)
 para revelar fotografías RAW, positivar negativos, capturar con Hotfolder y
 gestionar versiones con copias virtuales.
 
-**[Manual de usuario en español](doc/manual-nt-classic-engine.md)** con el flujo
+**[Manual de usuario en español](doc/manual-negative-therapee-levels-engine.md)** con el flujo
 de trabajo, los controles de cada herramienta y referencias a las pruebas.
 
 El código conserva la licencia [GNU GPL](LICENSE) y los [créditos de RawTherapee](AUTHORS.txt).
 
-## RawTherapee 5.13
+## Proyecto base · RawTherapee 5.13
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RawTherapee/RawTherapee/dev/rtdata/images/rt-logo-text-white.svg">

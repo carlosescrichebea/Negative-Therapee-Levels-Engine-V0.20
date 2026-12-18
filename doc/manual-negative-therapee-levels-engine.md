@@ -1,6 +1,6 @@
-# Manual de Negative Therapee 0.20 Levels Engine
+# Manual de Negative Therapee Levels Engine V0.20
 
-NT 0.20 Levels Engine es una edición de RawTherapee 5.13 para revelar RAW y positivar negativos digitalizados. Puedes usarla para convertir una fotografía, revisar distintas versiones de un mismo RAW y procesar las capturas a medida que llegan desde una cámara conectada.
+Negative Therapee Levels Engine V0.20 es una edición de RawTherapee 5.13 para revelar RAW y positivar negativos digitalizados. Puedes usarla para convertir una fotografía, revisar distintas versiones de un mismo RAW y procesar las capturas a medida que llegan desde una cámara conectada.
 
 ## Contenido
 

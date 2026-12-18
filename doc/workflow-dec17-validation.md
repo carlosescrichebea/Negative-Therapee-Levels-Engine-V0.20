@@ -1,6 +1,6 @@
 # Flujo clásico: rendimiento, protecciones y JPG
 
-Validación del 17 de diciembre de 2026 sobre **NT V 0.19 Classic Engine**. Los originales RAW y sus perfiles no se han modificado. No se ha intervenido en los motores experimentales de densidad.
+Validación del 17 de diciembre de 2026 sobre la **versión 0.19 del motor clásico**, anterior a Negative Therapee Levels Engine V0.20. Los originales RAW y sus perfiles no se han modificado. No se ha intervenido en los motores experimentales de densidad.
 
 ## Cambios y uso
 

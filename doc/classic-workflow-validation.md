@@ -1,6 +1,6 @@
 # Autoniveles protegidos y comparación con caché
 
-Se trabaja sobre la copia Classic Engine recuperada. La inversión clásica, su
+La validación se hizo sobre una compilación recuperada del motor clásico de positivado. La inversión clásica, su
 balance RAW, la corrección del positivo y el aspecto de escáner conservan su
 procesamiento. La protección es opcional, viene desactivada y se guarda en PP3.
 
